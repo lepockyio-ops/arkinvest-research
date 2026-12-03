@@ -38,3 +38,6 @@ arkinvest-research/
 - 本项目与 ARK Investment Management LLC 没有任何关联，也未获其认可或授权。“ARK Invest”仅用于说明本规范所依据的公开材料。
 - 本项目不包含、也不复制原文章的句子、段落或图表，只提炼宏观结构和研究方法。
 - 本项目不构成投资建议。
+
+
+https://docs.google.com/document/d/1wrlL2j7bLWLkwCihRXdE_321AIIpUFzqENw9vwuyMIs/edit?tab=t.0
